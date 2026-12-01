@@ -15,7 +15,7 @@ Kết quả (mặc định ra ./data):
     data/files/img/<id>.<ext> ảnh minh họa, đặt tên theo id bản ghi
 
 Trong CSV, cột fileId/anhId được thay bằng tên tệp (vd "p2062-2026.pdf").
-Script nạp dữ liệu Apps Script (apps-script/Setup.gs) sẽ đổi tên tệp này
+Script nạp dữ liệu Apps Script (back-end/Setup.gs) sẽ đổi tên tệp này
 thành ID tệp trên Google Drive sau khi tệp được tải lên.
 """
 import base64
@@ -25,7 +25,7 @@ import re
 import sys
 from pathlib import Path
 
-# Thứ tự cột chuẩn của từng bảng. Phải khớp với SCHEMA trong apps-script/Schema.gs.
+# Thứ tự cột chuẩn của từng bảng. Phải khớp với SCHEMA trong back-end/Schema.gs.
 COLUMNS = {
     "qd": ["id", "cap", "so", "ngay", "nam", "coQuan", "hinhThuc", "trichYeu", "link", "fileId"],
     "sk": ["id", "so", "ngay", "coQuan", "trichYeu", "danhSach", "link", "fileId"],

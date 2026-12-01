@@ -5,7 +5,7 @@ const vm = require('vm');
 const assert = require('assert');
 
 function createEnv(files) {
-const ROOT = path.join(__dirname, '..');
+const ROOT = path.join(__dirname, '..', '..'); // gốc kho
 let idSeq = 0;
 const newId = (p) => `${p}_${++idSeq}`;
 
@@ -148,7 +148,7 @@ Object.assign(ctx.Utilities, {
   getUuid: () => require('crypto').randomUUID(),
 });
 vm.createContext(ctx);
-for (const f of files) vm.runInContext(fs.readFileSync(path.join(ROOT, 'apps-script', f), 'utf8'), ctx, { filename: f });
+for (const f of files) vm.runInContext(fs.readFileSync(path.join(ROOT, 'back-end', f), 'utf8'), ctx, { filename: f });
 
   return { ctx, tokens, cacheStore, store, logs, sheetsById, filesById, foldersById, FakeFile, ROOT };
 }

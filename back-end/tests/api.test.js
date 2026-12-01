@@ -1,4 +1,4 @@
-// Kiểm thử Api.gs trên bản giả lập Apps Script. Chạy: node tests/api.test.js
+// Kiểm thử Api.gs trên bản giả lập Apps Script. Chạy: node back-end/tests/api.test.js
 const fs = require('fs');
 const path = require('path');
 const assert = require('assert');

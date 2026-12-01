@@ -1,7 +1,7 @@
 # Mô hình dữ liệu
 
 Một bảng tính Google tên **"Thi đua – Khen thưởng – Dữ liệu"**, mỗi bảng dưới đây là
-một trang tính, dòng 1 là tên cột. Nguồn chuẩn: `apps-script/Schema.gs`.
+một trang tính, dòng 1 là tên cột. Nguồn chuẩn: `back-end/Schema.gs`.
 
 Mọi bảng nghiệp vụ có thêm 2 cột hệ thống ở cuối: `capNhat` (thời điểm ISO) và
 `nguoiCapNhat` (email). Mọi ô lưu dạng văn bản. Ngày dạng `YYYY-MM-DD`.

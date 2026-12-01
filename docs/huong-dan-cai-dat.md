@@ -8,13 +8,13 @@ chung của bộ phận**, không dùng Gmail cá nhân.
 1. Vào <https://script.google.com>, chọn **Dự án mới**, đặt tên `Thi dua - Khen thuong API`.
 2. Mở **Cài đặt dự án** (biểu tượng bánh răng), bật **Hiển thị tệp kê khai "appsscript.json"**.
 3. Trong phần **Trình chỉnh sửa**, tạo các tệp và dán nội dung tương ứng từ thư mục
-   `apps-script/` của kho này:
+   `back-end/` của kho này:
    - `appsscript.json` (thay toàn bộ nội dung có sẵn)
    - `Schema.gs`
    - `Setup.gs`
    - Xóa tệp `Code.gs` mặc định nếu còn trống.
 
-(Cách khác cho người quen dòng lệnh: dùng công cụ `clasp` của Google để đẩy thư mục `apps-script/`.)
+(Cách khác cho người quen dòng lệnh: dùng công cụ `clasp` của Google để đẩy thư mục `back-end/`.)
 
 ## 2. Tạo bảng tính và thư mục
 
@@ -57,7 +57,7 @@ Mở bảng tính, trang tính `nguoidung`, mỗi cán bộ một dòng:
 
 ## 6. Thêm mã API
 
-Trong dự án Apps Script, tạo thêm tệp `Api.gs` và dán nội dung `apps-script/Api.gs`.
+Trong dự án Apps Script, tạo thêm tệp `Api.gs` và dán nội dung `back-end/Api.gs`.
 
 ## 7. Tạo OAuth Client ID (cho nút "Đăng nhập bằng Google")
 

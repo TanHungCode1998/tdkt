@@ -30,25 +30,25 @@ biểu mẫu và quy trình đề xuất. Người xem tra cứu công khai; cá
 ## Cấu trúc kho
 
 ```
-apps-script/     Mã Google Apps Script (Schema.gs, Setup.gs, Api.gs)
+back-end/        Mã Google Apps Script (Schema.gs, Setup.gs, Api.gs)
 data/seed/       Dữ liệu mẫu đã tách từ file mẫu (CSV + JSON), có trong git
 data/files/      PDF, ảnh, logo tách từ file mẫu (KHÔNG đưa vào git, tạo lại bằng tools/)
 docs/            Quyết định, mô hình dữ liệu, tiến độ, hướng dẫn cài đặt
 tools/           Script hỗ trợ (tách dữ liệu từ file mẫu)
-tests/           Kiểm thử chạy bằng Node (giả lập Apps Script)
-web/             (giai đoạn 4) ứng dụng React
+back-end/tests/  Kiểm thử chạy bằng Node (giả lập Apps Script)
+front-end/       (giai đoạn 4) ứng dụng React (Vite)
 ```
 
 ## Lệnh thường dùng
 
 ```bash
 python3 -I tools/extract_sample.py <file-mau.html> data   # tách dữ liệu, PDF, ảnh
-node tests/setup.test.js && node tests/api.test.js        # kiểm thử Apps Script (cần data/files)
+node back-end/tests/setup.test.js && node back-end/tests/api.test.js        # kiểm thử Apps Script (cần data/files)
 ```
 
 ## Quy ước
 
-- Thứ tự cột của mỗi bảng khai báo ở `apps-script/Schema.gs` (SCHEMA) và phải khớp
+- Thứ tự cột của mỗi bảng khai báo ở `back-end/Schema.gs` (SCHEMA) và phải khớp
   `COLUMNS` trong `tools/extract_sample.py`. Đổi cột thì sửa cả hai và `docs/du-lieu.md`.
 - Mọi ô trong Sheets lưu dạng văn bản; ngày theo dạng `YYYY-MM-DD`.
 - Cột tệp (`fileId`, `anhId`) chứa **ID tệp Google Drive**.

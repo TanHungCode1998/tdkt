@@ -1,5 +1,5 @@
-// Kiểm thử Setup.gs bằng bản giả lập Apps Script (tests/gas-mock.js).
-// Chạy: node tests/setup.test.js
+// Kiểm thử Setup.gs bằng bản giả lập Apps Script (back-end/tests/gas-mock.js).
+// Chạy: node back-end/tests/setup.test.js
 const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
