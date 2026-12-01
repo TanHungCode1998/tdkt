@@ -30,7 +30,7 @@ biểu mẫu và quy trình đề xuất. Người xem tra cứu công khai; cá
 ## Cấu trúc kho
 
 ```
-apps-script/     Mã Google Apps Script (Schema.gs, Setup.gs, sau này Api.gs...)
+apps-script/     Mã Google Apps Script (Schema.gs, Setup.gs, Api.gs)
 data/seed/       Dữ liệu mẫu đã tách từ file mẫu (CSV + JSON), có trong git
 data/files/      PDF, ảnh, logo tách từ file mẫu (KHÔNG đưa vào git, tạo lại bằng tools/)
 docs/            Quyết định, mô hình dữ liệu, tiến độ, hướng dẫn cài đặt
@@ -43,7 +43,7 @@ web/             (giai đoạn 4) ứng dụng React
 
 ```bash
 python3 -I tools/extract_sample.py <file-mau.html> data   # tách dữ liệu, PDF, ảnh
-node tests/setup.test.js                                  # kiểm thử Setup.gs
+node tests/setup.test.js && node tests/api.test.js        # kiểm thử Apps Script (cần data/files)
 ```
 
 ## Quy ước

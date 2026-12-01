@@ -8,11 +8,21 @@ Cập nhật sau mỗi phần việc. Mới nhất ở trên.
 | --- | --- | --- |
 | 1 | Chuẩn bị: tài khoản Google chung (bật xác minh 2 bước), danh sách email cán bộ | Chủ dự án đang làm |
 | 2 | Dữ liệu: bảng tính, thư mục Drive, nạp dữ liệu mẫu và 23 PDF | **Mã xong, chờ chạy trên tài khoản chung** |
-| 3 | API Apps Script: đọc công khai có bộ đệm, ghi có kiểm tra đăng nhập, tải tệp, nhật ký | Chưa làm |
+| 3 | API Apps Script: đọc công khai có bộ đệm, ghi có kiểm tra đăng nhập, tải tệp, nhật ký | **Mã xong, chờ triển khai trên tài khoản chung** |
 | 4 | Giao diện React: 7 màn hình như file mẫu, tìm kiếm không dấu, khu quản trị | Chưa làm |
 | 5 | Thử nghiệm, đo tốc độ, kiểm tra hạn mức, đưa lên Cloudflare Pages | Chưa làm |
 
 ## Nhật ký
+
+### 2026-12-01: giai đoạn 3 (API)
+
+- `apps-script/Api.gs`: `doGet` (`all`, `ping`), `doPost` (`me`, `save`, `delete`, `upload`, `saveCfg`, `users`, `saveUser`, `log`). Danh sách và định dạng ở đầu tệp.
+- Quyền: `bientap` thêm/sửa/tải tệp/sửa hướng dẫn; `quantri` thêm xóa bản ghi, quản lý người dùng, xem nhật ký.
+- Đăng nhập: kiểm tra ID token qua `oauth2.googleapis.com/tokeninfo` (aud = Script Property `CLIENT_ID`), đệm 10 phút.
+- Bộ đệm dữ liệu công khai: CacheService chia mảnh 90 KB, 6 giờ, xóa khi có ghi.
+- Tệp: chỉ PDF/ảnh, tối đa 10 MB, kiểm tra chữ ký `%PDF`; xóa bản ghi thì tệp vào thùng rác.
+- `tests/gas-mock.js` (giả lập dùng chung), `tests/api.test.js`.
+- Việc tiếp theo: chủ dự án làm bước 6–8 trong `docs/huong-dan-cai-dat.md`; tôi làm giai đoạn 4 (React).
 
 ### 2026-12-01: giai đoạn 2 (dữ liệu)
 

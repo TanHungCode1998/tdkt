@@ -52,3 +52,33 @@ Mở bảng tính, trang tính `nguoidung`, mỗi cán bộ một dòng:
 - **"Không mở được quyền xem"**: tài khoản thuộc Google Workspace có chính sách chặn chia sẻ ra ngoài. Báo lại để đổi cách phục vụ tệp.
 - **"Không thấy tệp ... trong thư mục nạp ban đầu"**: tệp chưa tải lên xong; chờ rồi chạy lại `buoc2_NapDuLieuMau`.
 - Đọc `nhatky` trong bảng tính để xem lần nạp đã làm gì.
+
+# Giai đoạn 3: bật API
+
+## 6. Thêm mã API
+
+Trong dự án Apps Script, tạo thêm tệp `Api.gs` và dán nội dung `apps-script/Api.gs`.
+
+## 7. Tạo OAuth Client ID (cho nút "Đăng nhập bằng Google")
+
+1. Vào <https://console.cloud.google.com>, đăng nhập tài khoản chung, tạo dự án `thidua-khenthuong`.
+2. **APIs & Services → OAuth consent screen**: chọn **External**, điền tên ứng dụng và email hỗ trợ, lưu.
+3. **APIs & Services → Credentials → Create credentials → OAuth client ID**, loại **Web application**.
+4. Mục **Authorized JavaScript origins** thêm: `http://localhost:5173` (chạy thử trên máy) và
+   địa chỉ Cloudflare Pages sau này (vd `https://tdkt.pages.dev`).
+5. Sao chép **Client ID** (dạng `....apps.googleusercontent.com`). Client ID không phải bí mật.
+6. Quay lại Apps Script: **Cài đặt dự án → Thuộc tính tập lệnh → Thêm**: tên `CLIENT_ID`, giá trị là Client ID vừa chép.
+
+## 8. Triển khai Web app
+
+1. **Triển khai → Triển khai mới → Loại: Ứng dụng web**.
+2. **Thực thi với tư cách**: Tôi (tài khoản chung). **Người có quyền truy cập**: Bất kỳ ai.
+3. Bấm **Triển khai**, cho phép quyền, chép **URL ứng dụng web** (kết thúc bằng `/exec`).
+4. Mở `URL/exec?action=ping` trên trình duyệt: phải thấy `{"ok":true,...}`.
+5. Gửi URL đó và Client ID cho người làm front-end (giai đoạn 4).
+
+Khi sửa mã sau này: **Triển khai → Quản lý triển khai → sửa (bút chì) → Phiên bản: Phiên bản mới**.
+Không tạo triển khai mới, để URL giữ nguyên.
+
+"Bất kỳ ai" nghĩa là ai cũng **gọi** được API, nhưng chỉ đọc được dữ liệu công khai.
+Mọi lệnh ghi đều kiểm tra token Google và trang tính `nguoidung`.
