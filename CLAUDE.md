@@ -56,3 +56,13 @@ node tests/setup.test.js                                  # kiểm thử Setup.g
 - Apps Script không trả lời preflight CORS: front-end gửi POST với `Content-Type: text/plain`,
   ID token nằm trong thân yêu cầu, không dùng header `Authorization`.
 - Mọi thay đổi dữ liệu từ khu quản trị phải ghi vào trang tính `nhatky`.
+
+## Tiết kiệm token (yêu cầu của chủ dự án, bắt buộc)
+
+- Chỉ đọc đúng phần cần: dùng `grep`, `head`, đọc theo dòng; không đọc nguyên tệp lớn.
+- Không bao giờ đọc nguyên file mẫu `hdtdkt.tanhung.html` (35 MB): dữ liệu đã tách sẵn ở
+  `data/seed/`; cần gì thêm thì trích bằng script, chỉ in kết quả ngắn.
+- Không mở PDF, ảnh, `seed.json` nếu không thật cần; xem CSV bằng `head`.
+- Trước một bước phải đọc hoặc viết rất nhiều nội dung (cả thư mục, nhiều tệp lớn,
+  sinh hàng nghìn dòng mã), báo chủ dự án trước và đề xuất cách gọn hơn.
+- Chạy lại kiểm thử chỉ phần liên quan; không lặp lại việc đã làm. Trả lời ngắn.
