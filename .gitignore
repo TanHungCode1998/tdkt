@@ -1,0 +1,7 @@
+data/files/
+node_modules/
+dist/
+.DS_Store
+*.zip
+.clasp.json
+.clasprc.json
