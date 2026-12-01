@@ -25,7 +25,7 @@ biểu mẫu và quy trình đề xuất. Người xem tra cứu công khai; cá
 | Tệp PDF, ảnh | Google Drive của tài khoản chung, thư mục `Tep-dinh-kem/<bang>` |
 | Đăng nhập | Google Identity Services, ID token kiểm tra ở Apps Script, theo trang tính `nguoidung` |
 | Host | Cloudflare Pages, giai đoạn đầu dùng địa chỉ `*.pages.dev` miễn phí |
-| Mã nguồn | Kho GitHub riêng tư của chủ dự án (TunPham) |
+| Mã nguồn | Kho GitHub `TanHungCode1998/tdkt` (tài khoản TunPham cũ đã bị khóa) |
 
 ## Cấu trúc kho
 

@@ -5,7 +5,7 @@ Mới nhất ở trên. Mỗi quyết định ghi ngày, nội dung và lý do.
 | Ngày | Quyết định | Lý do |
 | --- | --- | --- |
 | 2026-12-01 | Giai đoạn đầu dùng địa chỉ `*.pages.dev` miễn phí; mua tên miền riêng sau khi dùng thử | Dùng thử trước khi chi tiền; tên miền thêm sau không phải làm lại gì |
-| 2026-12-01 | Mã nguồn đặt trong kho GitHub riêng tư của chủ dự án (TunPham) | Lưu phiên bản; Cloudflare Pages tự build từ GitHub |
+| 2026-12-01 | Mã nguồn đặt trong kho GitHub `TanHungCode1998/tdkt` (tài khoản TunPham bị khóa) | Lưu phiên bản; Cloudflare Pages tự build từ GitHub |
 | 2026-12-01 | Host front-end trên Cloudflare Pages | Hệ thống riêng biệt, không dùng hosting/tên miền của phuongtanhung.gov.vn |
 | 2026-12-01 | Back-end Google Apps Script, front-end React (Vite) | Lượt truy cập mỗi ngày ít, nằm trong hạn mức miễn phí; không phải duy trì máy chủ PHP |
 | 2026-12-01 | Dữ liệu ở Google Sheets, tệp ở Google Drive của một tài khoản Google chung do bộ phận đứng tên | Miễn phí (15 GB), cán bộ quen dùng bảng tính |
