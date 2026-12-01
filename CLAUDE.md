@@ -19,7 +19,7 @@ biểu mẫu và quy trình đề xuất. Người xem tra cứu công khai; cá
 
 | Phần | Lựa chọn |
 | --- | --- |
-| Front-end | React + Vite, JavaScript thuần CSS lấy từ file mẫu, không thư viện giao diện |
+| Front-end | React + Vite, CSS lấy từ file mẫu, không thư viện giao diện |
 | Back-end | Google Apps Script, triển khai Web app (chạy bằng tài khoản Google chung) |
 | Dữ liệu | Google Sheets (một bảng tính, mỗi bảng một trang tính) |
 | Tệp PDF, ảnh | Google Drive của tài khoản chung, thư mục `Tep-dinh-kem/<bang>` |
