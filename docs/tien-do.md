@@ -17,7 +17,7 @@ Cập nhật sau mỗi phần việc. Mới nhất ở trên.
 ### 2026-12-01: giai đoạn 3 (API)
 
 - `apps-script/Api.gs`: `doGet` (`all`, `ping`), `doPost` (`me`, `save`, `delete`, `upload`, `saveCfg`, `users`, `saveUser`, `log`). Danh sách và định dạng ở đầu tệp.
-- Quyền: `bientap` thêm/sửa/tải tệp/sửa hướng dẫn; `quantri` thêm xóa bản ghi, quản lý người dùng, xem nhật ký.
+- Quyền: `bientap` thêm/sửa/tải tệp/sửa hướng dẫn; `quantri` thêm quyền xóa bản ghi, quản lý người dùng, xem nhật ký.
 - Đăng nhập: kiểm tra ID token qua `oauth2.googleapis.com/tokeninfo` (aud = Script Property `CLIENT_ID`), đệm 10 phút.
 - Bộ đệm dữ liệu công khai: CacheService chia mảnh 90 KB, 6 giờ, xóa khi có ghi.
 - Tệp: chỉ PDF/ảnh, tối đa 10 MB, kiểm tra chữ ký `%PDF`; xóa bản ghi thì tệp vào thùng rác.
